@@ -91,15 +91,27 @@ export default function SiteAdmin() {
 
       <Panel
         title="Currency display"
-        description="Catalogue prices are stored in GBP. These rates convert them for display in GBP, USD, CAD and NGN — the invoice stays in GBP."
+        description="Catalogue prices are entered in Naira — that is the base amount locals see. These rates convert them for display in GBP, USD and CAD."
       >
         <div className="grid-4">
-          <TextField label="Base currency" value="GBP" onChange={() => undefined} />
+          <TextField label="Base currency" value="NGN (₦)" onChange={() => undefined} />
           <NumberField
-            label="USD per £1"
+            label="Naira per £1"
+            value={currencies.rates.GBP}
+            step={0.01}
+            min={1}
+            onChange={(rate) =>
+              setDraft((current) => ({
+                ...current,
+                currencies: { ...current.currencies, rates: { ...current.currencies.rates, GBP: rate } },
+              }))
+            }
+          />
+          <NumberField
+            label="Naira per $1"
             value={currencies.rates.USD}
             step={0.01}
-            min={0.1}
+            min={1}
             onChange={(rate) =>
               setDraft((current) => ({
                 ...current,
@@ -108,26 +120,14 @@ export default function SiteAdmin() {
             }
           />
           <NumberField
-            label="CAD per £1"
+            label="Naira per C$1"
             value={currencies.rates.CAD}
             step={0.01}
-            min={0.1}
+            min={1}
             onChange={(rate) =>
               setDraft((current) => ({
                 ...current,
                 currencies: { ...current.currencies, rates: { ...current.currencies.rates, CAD: rate } },
-              }))
-            }
-          />
-          <NumberField
-            label="NGN per £1"
-            value={currencies.rates.NGN}
-            step={0.01}
-            min={0.1}
-            onChange={(rate) =>
-              setDraft((current) => ({
-                ...current,
-                currencies: { ...current.currencies, rates: { ...current.currencies.rates, NGN: rate } },
               }))
             }
           />

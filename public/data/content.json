@@ -8,16 +8,21 @@
   },
   "announcement": "Christmas cut-off: pantry orders by 12 December for pre-Christmas delivery to the UK, US and Canada.",
   "contact": {
-    "whatsapp": "",
-    "phone": "",
+    "whatsapp": "2348023108299",
+    "phone": "+2348023108299",
     "email": "",
     "address": "Cold room and packing hub, Lekki, Lagos",
     "hours": "Cold room 24/7 · Office Mon–Sat, 8:00–19:00 WAT",
     "instagram": ""
   },
   "currencies": {
-    "base": "GBP",
-    "rates": { "GBP": 1, "USD": 1.3, "CAD": 1.85, "NGN": 1764.41 }
+    "base": "NGN",
+    "rates": {
+      "GBP": 1764.41,
+      "USD": 1357.2385,
+      "CAD": 953.7351,
+      "NGN": 1
+    }
   },
   "hero": {
     "eyebrow": "Lagos → London · New York · Toronto",
@@ -28,10 +33,22 @@
     "imageCaption": "This week's pantry run — sealed, weighed and logged before air freight."
   },
   "stats": [
-    { "value": "48h", "label": "Market to packing hub" },
-    { "value": "5–8 days", "label": "Door to door" },
-    { "value": "3", "label": "Delivery markets" },
-    { "value": "24/7", "label": "Lagos cold room" }
+    {
+      "value": "48h",
+      "label": "Market to packing hub"
+    },
+    {
+      "value": "5–8 days",
+      "label": "Door to door"
+    },
+    {
+      "value": "3",
+      "label": "Delivery markets"
+    },
+    {
+      "value": "24/7",
+      "label": "Lagos cold room"
+    }
   ],
   "features": [
     {
@@ -90,10 +107,14 @@
       "category": "grains",
       "unit": "5 kg jute bag",
       "weightKg": 5.2,
-      "price": 14.5,
+      "price": 25584,
       "blurb": "Clean, long-grain rice with a firm bite. The bag that disappears fastest.",
       "description": "Hand-sorted long-grain rice with minimal broken grains. Rinses clear, cooks fluffy and holds up in jollof without turning to mush. Packed in a stitched jute bag with a moisture liner for the journey.",
-      "tags": ["Staple", "Jute-packed", "Best seller"],
+      "tags": [
+        "Staple",
+        "Jute-packed",
+        "Best seller"
+      ],
       "badge": "Best seller",
       "featured": true,
       "available": true
@@ -104,10 +125,13 @@
       "category": "grains",
       "unit": "2 kg bag",
       "weightKg": 2.1,
-      "price": 9.0,
+      "price": 15880,
       "blurb": "Sweet, soft-cooking beans for ewa agoyin and porridge.",
       "description": "Oloyin beans selected for sweetness and a quick, creamy cook. Sorted for stones and chaff, then sealed in a food-grade liner. Soak briefly and they are ready for ewa agoyin, moi moi or plain bean porridge.",
-      "tags": ["Staple", "Stone-sorted"],
+      "tags": [
+        "Staple",
+        "Stone-sorted"
+      ],
       "available": true
     },
     {
@@ -116,10 +140,13 @@
       "category": "grains",
       "unit": "4 kg bag",
       "weightKg": 4.1,
-      "price": 11.0,
+      "price": 19409,
       "blurb": "Sour, crisp and properly fermented. Cold water, sugar, groundnuts.",
       "description": "Fermented cassava garri from Ijebu producers, sieved fine and dried hard so it stays crisp in transit. The classic cold-water soak with sugar and roasted groundnuts, or as a swallow with egusi.",
-      "tags": ["Fermented", "Gluten-free"],
+      "tags": [
+        "Fermented",
+        "Gluten-free"
+      ],
       "available": true
     },
     {
@@ -128,10 +155,13 @@
       "category": "grains",
       "unit": "2 kg bag",
       "weightKg": 2.1,
-      "price": 8.5,
+      "price": 14998,
       "blurb": "Smooth, dark elubo for amala that turns properly.",
       "description": "Sun-dried yam flour milled fine for a smooth, dark amala. Stir with a wooden spoon into boiling water and it comes together without lumps. Sealed the day it is milled.",
-      "tags": ["Staple", "Fresh-milled"],
+      "tags": [
+        "Staple",
+        "Fresh-milled"
+      ],
       "available": true
     },
     {
@@ -140,10 +170,13 @@
       "category": "peppers",
       "unit": "500 g pouch",
       "weightKg": 0.55,
-      "price": 7.5,
+      "price": 13234,
       "blurb": "Deep-red sweet peppers, sun-dried whole. The colour base for stew.",
       "description": "Whole tatashe peppers dried in the sun until leathery and deep red. Blend with scotch bonnet and onion for a stew base with real colour, or grind for a smoky dry rub. Sealed in a resealable pouch.",
-      "tags": ["Sun-dried", "Stew base"],
+      "tags": [
+        "Sun-dried",
+        "Stew base"
+      ],
       "badge": "New harvest",
       "featured": true,
       "available": true
@@ -154,10 +187,13 @@
       "category": "peppers",
       "unit": "250 g pouch",
       "weightKg": 0.28,
-      "price": 6.0,
+      "price": 10586,
       "blurb": "Small, fierce and aromatic. A little goes a long way.",
       "description": "Ground cameroon pepper with a sharp, clean heat and a fruity finish. Use sparingly in stews, suya and pepper soup. Packed in a resealable pouch that keeps the aroma in.",
-      "tags": ["Hot", "Ground fresh"],
+      "tags": [
+        "Hot",
+        "Ground fresh"
+      ],
       "available": true
     },
     {
@@ -166,10 +202,13 @@
       "category": "peppers",
       "unit": "500 g pouch",
       "weightKg": 0.55,
-      "price": 9.5,
+      "price": 16762,
       "blurb": "Clean, dry and deeply savoury. The backbone of good soup.",
       "description": "Whole crayfish dried until brittle and clean, with no filler or grit. Grind into egusi, ogbono or pepper soup for the savoury depth that is hard to fake. Stored cool and sealed.",
-      "tags": ["Umami", "Soup essential"],
+      "tags": [
+        "Umami",
+        "Soup essential"
+      ],
       "available": true
     },
     {
@@ -178,10 +217,13 @@
       "category": "peppers",
       "unit": "200 g tin",
       "weightKg": 0.24,
-      "price": 6.5,
+      "price": 11469,
       "blurb": "Groundnut, ginger, garlic and chilli. Yaji, balanced for the grill.",
       "description": "A balanced yaji blend: roasted groundnut, ginger, garlic, onion powder and chilli. Dust over grilled beef, chicken or tofu, or stir into yoghurt for a quick marinade. Tinned to travel.",
-      "tags": ["Yaji", "Blend"],
+      "tags": [
+        "Yaji",
+        "Blend"
+      ],
       "badge": "Blend of the month",
       "available": true
     },
@@ -191,10 +233,13 @@
       "category": "oils",
       "unit": "1 L bottle",
       "weightKg": 1.1,
-      "price": 8.0,
+      "price": 14115,
       "blurb": "Thick, red and unfiltered. Real palm oil, not the pale stuff.",
       "description": "Unrefined red palm oil pressed from ripe fruit, with the deep colour and body that stews need. Bottled in food-grade PET with a tamper seal, padded for the journey. Solidifies in the cold — that is normal.",
-      "tags": ["Unrefined", "Stew essential"],
+      "tags": [
+        "Unrefined",
+        "Stew essential"
+      ],
       "badge": "Cold-pressed",
       "featured": true,
       "available": true
@@ -205,10 +250,13 @@
       "category": "oils",
       "unit": "1 kg pouch",
       "weightKg": 1.05,
-      "price": 9.5,
+      "price": 16762,
       "blurb": "Melon seeds, milled coarse. Thick, nutty soup in one pot.",
       "description": "Egusi melon seeds, cleaned and milled coarse so the soup keeps texture. Blend with pepper and onion, fry down, then simmer with stock and leafy greens. Sealed in a food-grade pouch.",
-      "tags": ["Milled", "Soup base"],
+      "tags": [
+        "Milled",
+        "Soup base"
+      ],
       "available": true
     },
     {
@@ -217,10 +265,13 @@
       "category": "oils",
       "unit": "500 g pouch",
       "weightKg": 0.55,
-      "price": 7.0,
+      "price": 12351,
       "blurb": "Draw soup, sorted and milled. Smooth, not gluey.",
       "description": "Ogbono seeds sorted for quality and milled fresh. Gives a proper draw to soup without turning sticky. Keep sealed and dry; a little goes a long way.",
-      "tags": ["Draw soup", "Fresh-milled"],
+      "tags": [
+        "Draw soup",
+        "Fresh-milled"
+      ],
       "available": true
     },
     {
@@ -229,10 +280,13 @@
       "category": "frozen",
       "unit": "1 kg pack",
       "weightKg": 1.05,
-      "price": 13.0,
+      "price": 22937,
       "blurb": "Golden, firm and smoky. Ready for beans, rice or pepper soup.",
       "description": "Mackerel smoked over hardwood until the skin is golden and the flesh firm. Vacuum-sealed and frozen for the journey. Rehydrate in warm water, then flake into beans, rice or pepper soup.",
-      "tags": ["Vacuum-sealed", "Frozen"],
+      "tags": [
+        "Vacuum-sealed",
+        "Frozen"
+      ],
       "badge": "Air-freighted",
       "featured": true,
       "available": true
@@ -243,10 +297,13 @@
       "category": "frozen",
       "unit": "1 kg pack",
       "weightKg": 1.05,
-      "price": 16.0,
+      "price": 28231,
       "blurb": "Dry, pale and pungent in the right way. Soup depth.",
       "description": "Cured stockfish with a clean, pale flesh and the deep savoury aroma that defines egusi and pepper soup. Cut, vacuum-sealed and frozen. Soak and rinse before cooking.",
-      "tags": ["Cured", "Chef favourite"],
+      "tags": [
+        "Cured",
+        "Chef favourite"
+      ],
       "available": true
     },
     {
@@ -255,10 +312,13 @@
       "category": "snacks",
       "unit": "300 g pouch",
       "weightKg": 0.32,
-      "price": 5.5,
+      "price": 9705,
       "blurb": "Thin, crisp and lightly salted. Gone in one sitting.",
       "description": "Green plantain sliced thin, fried crisp and salted lightly. Packed in a foil-lined pouch so they arrive crunchy. The snack that disappears before the parcel is unpacked.",
-      "tags": ["Crisps", "Salted"],
+      "tags": [
+        "Crisps",
+        "Salted"
+      ],
       "available": true
     },
     {
@@ -267,10 +327,13 @@
       "category": "snacks",
       "unit": "500 g tin",
       "weightKg": 0.55,
-      "price": 6.5,
+      "price": 11469,
       "blurb": "Crunchy, sweet and nutmeg-scented. Properly addictive.",
       "description": "Bite-size fried dough with nutmeg and a clean crunch, packed in a keepsake tin. Made in small batches so they stay fresh through transit. Share them — or do not.",
-      "tags": ["Baked small-batch", "Sweet"],
+      "tags": [
+        "Baked small-batch",
+        "Sweet"
+      ],
       "available": true
     }
   ],
@@ -285,7 +348,7 @@
         "id": "cube-5",
         "name": "Clear ice cubes",
         "size": "5 kg bag",
-        "price": 4.5,
+        "price": 7940,
         "blurb": "Slow-frozen, clear cubes that melt slowly in the glass.",
         "badge": "Best seller",
         "available": true
@@ -294,7 +357,7 @@
         "id": "cube-10",
         "name": "Clear ice cubes",
         "size": "10 kg bag",
-        "price": 8.0,
+        "price": 14115,
         "blurb": "The party and restaurant size. Packed in a food-grade liner.",
         "available": true
       },
@@ -302,7 +365,7 @@
         "id": "block-25",
         "name": "Ice block",
         "size": "25 kg block",
-        "price": 12.0,
+        "price": 21173,
         "blurb": "Dense block ice for coolers, fish displays and events.",
         "available": true
       },
@@ -310,7 +373,7 @@
         "id": "crushed-10",
         "name": "Crushed ice",
         "size": "10 kg bag",
-        "price": 9.0,
+        "price": 15880,
         "blurb": "Freshly crushed for displays, seafood counters and cocktails.",
         "available": true
       },
@@ -318,17 +381,33 @@
         "id": "event-pack",
         "name": "Event pack",
         "size": "20 × 5 kg bags",
-        "price": 80.0,
+        "price": 141153,
         "blurb": "A full event's ice in one drop, with staggered delivery on request.",
         "badge": "Events",
         "available": true
       }
     ],
     "zones": [
-      { "name": "Lekki Phase 1, Ikoyi & Victoria Island", "eta": "Same day", "note": "Order before 12:00" },
-      { "name": "Ajah, Sangotedo & Chevron", "eta": "Same day", "note": "Order before 11:00" },
-      { "name": "Ikeja & Lagos mainland", "eta": "Next day", "note": "Morning or evening window" },
-      { "name": "Epe & Ibeju-Lekki", "eta": "Scheduled", "note": "Two drops daily" }
+      {
+        "name": "Lekki Phase 1, Ikoyi & Victoria Island",
+        "eta": "Same day",
+        "note": "Order before 12:00"
+      },
+      {
+        "name": "Ajah, Sangotedo & Chevron",
+        "eta": "Same day",
+        "note": "Order before 11:00"
+      },
+      {
+        "name": "Ikeja & Lagos mainland",
+        "eta": "Next day",
+        "note": "Morning or evening window"
+      },
+      {
+        "name": "Epe & Ibeju-Lekki",
+        "eta": "Scheduled",
+        "note": "Two drops daily"
+      }
     ],
     "notes": [
       "Same-day delivery on orders confirmed before the zone cut-off.",
@@ -343,11 +422,16 @@
       "output": "40 kg / 24h",
       "power": "220–240 V",
       "storage": "15 kg bin",
-      "daily": 35,
-      "weekly": 180,
-      "monthly": 520,
-      "deposit": 250,
-      "includes": ["Delivery & installation", "Deep-clean before handover", "First service included", "WhatsApp support line"],
+      "daily": 61754,
+      "weekly": 317594,
+      "monthly": 917493,
+      "deposit": 441103,
+      "includes": [
+        "Delivery & installation",
+        "Deep-clean before handover",
+        "First service included",
+        "WhatsApp support line"
+      ],
       "available": true
     },
     {
@@ -356,11 +440,17 @@
       "output": "80 kg / 24h",
       "power": "220–240 V",
       "storage": "25 kg bin",
-      "daily": 55,
-      "weekly": 290,
-      "monthly": 850,
-      "deposit": 400,
-      "includes": ["Delivery & installation", "Deep-clean before handover", "First service included", "WhatsApp support line", "Filter set"],
+      "daily": 97043,
+      "weekly": 511679,
+      "monthly": 1499749,
+      "deposit": 705764,
+      "includes": [
+        "Delivery & installation",
+        "Deep-clean before handover",
+        "First service included",
+        "WhatsApp support line",
+        "Filter set"
+      ],
       "available": true
     },
     {
@@ -369,11 +459,18 @@
       "output": "150 kg / 24h",
       "power": "220–240 V",
       "storage": "50 kg bin",
-      "daily": 85,
-      "weekly": 450,
-      "monthly": 1300,
-      "deposit": 700,
-      "includes": ["Delivery & installation", "Deep-clean before handover", "Two services included", "Priority WhatsApp line", "Filter sets", "Site check before delivery"],
+      "daily": 149975,
+      "weekly": 793985,
+      "monthly": 2293733,
+      "deposit": 1235087,
+      "includes": [
+        "Delivery & installation",
+        "Deep-clean before handover",
+        "Two services included",
+        "Priority WhatsApp line",
+        "Filter sets",
+        "Site check before delivery"
+      ],
       "available": true
     }
   ],

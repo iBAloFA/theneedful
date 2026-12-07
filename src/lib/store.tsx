@@ -22,8 +22,8 @@ interface SiteContextValue {
   source: 'seed' | 'live'
   currency: CurrencyCode
   setCurrency: (code: CurrencyCode) => void
-  price: (gbp: number) => string
-  convert: (gbp: number) => number
+  price: (amount: number) => string
+  convert: (amount: number) => number
   cart: CartLine[]
   cartCount: number
   cartWeight: number
@@ -59,7 +59,7 @@ export function SiteProvider({ children }: { children: ReactNode }) {
   const [source, setSource] = useState<'seed' | 'live'>('seed')
   const [currency, setCurrencyState] = useState<CurrencyCode>(() => {
     const stored = localStorage.getItem(CURRENCY_KEY)
-    return stored === 'USD' || stored === 'CAD' || stored === 'NGN' || stored === 'GBP' ? stored : 'GBP'
+    return stored === 'USD' || stored === 'CAD' || stored === 'NGN' || stored === 'GBP' ? stored : 'NGN'
   })
   const [cart, setCart] = useState<CartLine[]>(readStoredCart)
   const [cartOpen, setCartOpen] = useState(false)
@@ -68,11 +68,13 @@ export function SiteProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let cancelled = false
-    const url = `${import.meta.env.BASE_URL}data/content.json`
+    const url = `${import.meta.env.BASE_URL}data/content.json?v=${Date.now()}`
     fetch(url, { cache: 'no-store' })
       .then((response) => (response.ok ? response.json() : Promise.reject(new Error(String(response.status)))))
       .then((data: SiteContent) => {
         if (cancelled || !data || !Array.isArray(data.products)) return
+        // Pre-Naira content stored GBP amounts; converting it with Naira rates would show ₦0.
+        if (data.currencies?.base !== 'NGN') return
         setContent(data)
         setSource('live')
       })
@@ -118,8 +120,8 @@ export function SiteProvider({ children }: { children: ReactNode }) {
   )
 
   const rate = content.currencies.rates[currency] ?? seed.currencies.rates[currency] ?? 1
-  const convert = useCallback((gbp: number) => Math.round(gbp * rate * 100) / 100, [rate])
-  const price = useCallback((gbp: number) => formatMoney(convert(gbp), currency), [convert, currency])
+  const convert = useCallback((amount: number) => Math.round((amount / rate) * 100) / 100, [rate])
+  const price = useCallback((amount: number) => formatMoney(convert(amount), currency), [convert, currency])
 
   const addToCart = useCallback(
     (id: string, qty = 1) => {

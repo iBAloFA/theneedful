@@ -24,11 +24,11 @@ npm run preview  # serve the production build
 
 - `brand`, `announcement`, `contact`, `currencies`
 - `hero`, `stats`, `features`
-- `categories[]`, `products[]` (prices stored in **GBP**)
+- `categories[]`, `products[]` (prices stored in **Naira**)
 - `coldRoom` (copy, ice lines, delivery zones), `rentals[]`
 - `markets[]`, `logistics` (steps, FAQs, packaging, restrictions), `about`
 
-Currency display is converted from GBP using the admin-editable `currencies.rates` (GBP, USD, CAD and NGN). Invoices and quotes remain GBP-based.
+Naira is the base currency, so every catalogue amount and admin price field is entered in ₦. Display in GBP, USD and CAD is converted with the admin-editable `currencies.rates`, where each rate is the number of Naira one unit of that currency is worth (e.g. `GBP: 1764.41`). Visitors see Naira by default and can switch currency in the header.
 
 ## Admin panel
 

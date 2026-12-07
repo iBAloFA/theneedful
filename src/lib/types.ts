@@ -85,6 +85,7 @@ export interface SiteContent {
   }
   currencies: {
     base: CurrencyCode
+    // Value of one unit of each currency expressed in base-currency units.
     rates: Record<CurrencyCode, number>
   }
   hero: {

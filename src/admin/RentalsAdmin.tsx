@@ -98,23 +98,27 @@ export default function RentalsAdmin() {
               </div>
               <div className="grid-4">
                 <NumberField
-                  label="Daily (GBP)"
+                  label="Daily (₦)"
                   value={rental.daily}
+                  step={100}
                   onChange={(daily) => patchRental(rental.id, { daily })}
                 />
                 <NumberField
-                  label="Weekly (GBP)"
+                  label="Weekly (₦)"
                   value={rental.weekly}
+                  step={100}
                   onChange={(weekly) => patchRental(rental.id, { weekly })}
                 />
                 <NumberField
-                  label="Monthly (GBP)"
+                  label="Monthly (₦)"
                   value={rental.monthly}
+                  step={100}
                   onChange={(monthly) => patchRental(rental.id, { monthly })}
                 />
                 <NumberField
-                  label="Deposit (GBP)"
+                  label="Deposit (₦)"
                   value={rental.deposit}
+                  step={100}
                   onChange={(deposit) => patchRental(rental.id, { deposit })}
                 />
               </div>

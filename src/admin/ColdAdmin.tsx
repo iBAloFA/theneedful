@@ -59,7 +59,7 @@ export default function ColdAdmin() {
 
       <Panel
         title="Ice products"
-        description="Bags and blocks sold from the cold room. Prices are in GBP and converted for display."
+        description="Bags and blocks sold from the cold room. Prices are in Naira and converted for display."
         actions={
           <button type="button" className="btn btn--sm btn--quiet" onClick={addProduct}>
             <Plus size={14} /> Add ice line
@@ -84,8 +84,9 @@ export default function ColdAdmin() {
                 <TextField label="Name" value={product.name} onChange={(name) => patchProduct(product.id, { name })} />
                 <TextField label="Size" value={product.size} onChange={(size) => patchProduct(product.id, { size })} />
                 <NumberField
-                  label="Price (GBP)"
+                  label="Price (₦)"
                   value={product.price}
+                  step={100}
                   onChange={(price) => patchProduct(product.id, { price })}
                 />
               </div>

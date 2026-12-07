@@ -1,18 +1,19 @@
 import type { CurrencyCode } from './types'
 
-export const CURRENCY_META: Record<CurrencyCode, { label: string; locale: string }> = {
-  GBP: { label: 'GBP £', locale: 'en-GB' },
-  USD: { label: 'USD $', locale: 'en-US' },
-  CAD: { label: 'CAD C$', locale: 'en-CA' },
-  NGN: { label: 'NGN ₦', locale: 'en-NG' },
+export const CURRENCY_META: Record<CurrencyCode, { label: string; locale: string; decimals: number }> = {
+  GBP: { label: 'GBP £', locale: 'en-GB', decimals: 2 },
+  USD: { label: 'USD $', locale: 'en-US', decimals: 2 },
+  CAD: { label: 'CAD C$', locale: 'en-CA', decimals: 2 },
+  NGN: { label: 'NGN ₦', locale: 'en-NG', decimals: 0 },
 }
 
 export function formatMoney(value: number, code: CurrencyCode): string {
-  return new Intl.NumberFormat(CURRENCY_META[code].locale, {
+  const { locale, decimals } = CURRENCY_META[code]
+  return new Intl.NumberFormat(locale, {
     style: 'currency',
     currency: code,
-    minimumFractionDigits: 2,
-    maximumFractionDigits: 2,
+    minimumFractionDigits: decimals,
+    maximumFractionDigits: decimals,
   }).format(value)
 }
 

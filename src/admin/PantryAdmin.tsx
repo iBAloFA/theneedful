@@ -118,7 +118,7 @@ export default function PantryAdmin() {
                   </small>
                 </span>
                 <span className="inventory-row__side">
-                  <strong>£{product.price.toFixed(2)}</strong>
+                  <strong>₦{Math.round(product.price).toLocaleString('en-NG')}</strong>
                   <small className={product.available ? 'is-ok' : 'is-out'}>
                     {product.available ? 'Live' : 'Sold out'}
                   </small>
@@ -187,9 +187,9 @@ export default function PantryAdmin() {
                   hint="Used to estimate freight."
                 />
                 <NumberField
-                  label="Price (GBP)"
+                  label="Price (₦)"
                   value={selected.price}
-                  step={0.01}
+                  step={100}
                   onChange={(price) => patchSelected({ price })}
                 />
               </div>

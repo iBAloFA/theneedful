@@ -1,14 +1,14 @@
 import type { IceProduct, Rental, SiteContent } from './types'
 
 interface Money {
-  price: (gbp: number) => string
+  price: (amount: number) => string
 }
 
 export function pantryQuoteMessage(
   content: SiteContent,
   lines: { product: { name: string; unit: string; price: number; weightKg: number }; qty: number }[],
   money: Money,
-  subtotalGbp: number,
+  subtotal: number,
   weightKg: number,
 ): string {
   const items = lines.map((line) => `• ${line.qty} × ${line.product.name} (${line.product.unit})`).join('\n')
@@ -17,7 +17,7 @@ export function pantryQuoteMessage(
     '',
     items,
     '',
-    `Items subtotal: ${money.price(subtotalGbp)}`,
+    `Items subtotal: ${money.price(subtotal)}`,
     `Packed weight: approx. ${weightKg.toFixed(1)} kg`,
     'Deliver to: [UK / US / Canada — please confirm]',
     'Name: ',
@@ -30,7 +30,7 @@ export function iceOrderMessage(
   content: SiteContent,
   lines: { item: IceProduct; qty: number }[],
   money: Money,
-  subtotalGbp: number,
+  subtotal: number,
 ): string {
   const items = lines.map((line) => `• ${line.qty} × ${line.item.name} — ${line.item.size}`).join('\n')
   return [
@@ -38,7 +38,7 @@ export function iceOrderMessage(
     '',
     items,
     '',
-    `Order subtotal: ${money.price(subtotalGbp)}`,
+    `Order subtotal: ${money.price(subtotal)}`,
     'Delivery zone: ',
     'Address: ',
     'Preferred time: ',

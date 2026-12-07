@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "brand": {
+    "name": "The Needful",
+    "tagline": "Classic pantry. Cold chain. Delivered.",
+    "legalName": "The Needful Foods & Cold Chain",
+    "description": "West African pantry staples shipped door-to-door to the UK, US and Canada, and a 24-hour Lagos cold room for clear ice and ice-machine rental."
+  },
+  "announcement": "Christmas cut-off: pantry orders by 12 December for pre-Christmas delivery to the UK, US and Canada.",
+  "contact": {
+    "whatsapp": "",
+    "phone": "",
+    "email": "",
+    "address": "Cold room and packing hub, Lekki, Lagos",
+    "hours": "Cold room 24/7 · Office Mon–Sat, 8:00–19:00 WAT",
+    "instagram": ""
+  },
+  "currencies": {
+    "base": "GBP",
+    "rates": { "GBP": 1, "USD": 1.27, "CAD": 1.72 }
+  },
+  "hero": {
+    "eyebrow": "Lagos → London · New York · Toronto",
+    "title": "The taste of home,",
+    "accent": "shipped cold and proper.",
+    "body": "Jute-packed rice and garri, sun-dried peppers, cold-pressed palm oil and smoked fish. Sourced by hand in Lagos markets, sealed for the journey, and delivered to your door across the UK, US and Canada.",
+    "image": "images/hero-pantry.webp",
+    "imageCaption": "This week's pantry run — sealed, weighed and logged before air freight."
+  },
+  "stats": [
+    { "value": "48h", "label": "Market to packing hub" },
+    { "value": "5–8 days", "label": "Door to door" },
+    { "value": "3", "label": "Delivery markets" },
+    { "value": "24/7", "label": "Lagos cold room" }
+  ],
+  "features": [
+    {
+      "title": "Sourced, not bought blind",
+      "body": "Our buyers select grades by hand in Lagos markets — rice that cooks right, beans that soften, peppers that still smell of the sun. Nothing leaves the hub without a weight check and a seal."
+    },
+    {
+      "title": "Cold chain with a paper trail",
+      "body": "Frozen and smoked lines travel in insulated liners with temperature loggers where the route allows. Every shipment has a packing list, a weight record and a photo set before it is released."
+    },
+    {
+      "title": "Customs-literate",
+      "body": "Correct commercial invoices, HS-coded packing lists and destination-specific declarations are prepared with each order, so your parcel clears without the usual back-and-forth."
+    },
+    {
+      "title": "One quote, no surprises",
+      "body": "Packing, freight and handling are quoted together before you pay. You approve the weight and the route, then we ship. No surprise surcharges at the door."
+    }
+  ],
+  "categories": [
+    {
+      "id": "grains",
+      "name": "Grains & staples",
+      "blurb": "Rice, beans, garri and elubo — the everyday base of the pot.",
+      "image": "images/pantry-grains.webp"
+    },
+    {
+      "id": "peppers",
+      "name": "Peppers & spices",
+      "blurb": "Sun-dried tatashe, cameroon pepper, crayfish and suya blends.",
+      "image": "images/pantry-peppers.webp"
+    },
+    {
+      "id": "oils",
+      "name": "Oils & condiments",
+      "blurb": "Cold-pressed palm oil, egusi, ogbono and locust beans.",
+      "image": "images/pantry-oils.webp"
+    },
+    {
+      "id": "frozen",
+      "name": "Frozen & smoked",
+      "blurb": "Smoked mackerel, stockfish and vacuum-sealed frozen lines.",
+      "image": "images/pantry-frozen.webp"
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks & sweets",
+      "blurb": "Plantain chips, chin chin and the small comforts.",
+      "image": "images/pantry-snacks.webp"
+    }
+  ],
+  "products": [
+    {
+      "id": "premium-long-grain-rice",
+      "name": "Premium long-grain rice",
+      "category": "grains",
+      "unit": "5 kg jute bag",
+      "weightKg": 5.2,
+      "price": 14.5,
+      "blurb": "Clean, long-grain rice with a firm bite. The bag that disappears fastest.",
+      "description": "Hand-sorted long-grain rice with minimal broken grains. Rinses clear, cooks fluffy and holds up in jollof without turning to mush. Packed in a stitched jute bag with a moisture liner for the journey.",
+      "tags": ["Staple", "Jute-packed", "Best seller"],
+      "badge": "Best seller",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "honey-beans-oloyin",
+      "name": "Honey beans (oloyin)",
+      "category": "grains",
+      "unit": "2 kg bag",
+      "weightKg": 2.1,
+      "price": 9.0,
+      "blurb": "Sweet, soft-cooking beans for ewa agoyin and porridge.",
+      "description": "Oloyin beans selected for sweetness and a quick, creamy cook. Sorted for stones and chaff, then sealed in a food-grade liner. Soak briefly and they are ready for ewa agoyin, moi moi or plain bean porridge.",
+      "tags": ["Staple", "Stone-sorted"],
+      "available": true
+    },
+    {
+      "id": "ijebu-garri",
+      "name": "Ijebu garri",
+      "category": "grains",
+      "unit": "4 kg bag",
+      "weightKg": 4.1,
+      "price": 11.0,
+      "blurb": "Sour, crisp and properly fermented. Cold water, sugar, groundnuts.",
+      "description": "Fermented cassava garri from Ijebu producers, sieved fine and dried hard so it stays crisp in transit. The classic cold-water soak with sugar and roasted groundnuts, or as a swallow with egusi.",
+      "tags": ["Fermented", "Gluten-free"],
+      "available": true
+    },
+    {
+      "id": "yam-flour-elubo",
+      "name": "Yam flour (elubo)",
+      "category": "grains",
+      "unit": "2 kg bag",
+      "weightKg": 2.1,
+      "price": 8.5,
+      "blurb": "Smooth, dark elubo for amala that turns properly.",
+      "description": "Sun-dried yam flour milled fine for a smooth, dark amala. Stir with a wooden spoon into boiling water and it comes together without lumps. Sealed the day it is milled.",
+      "tags": ["Staple", "Fresh-milled"],
+      "available": true
+    },
+    {
+      "id": "dried-tatashe",
+      "name": "Dried tatashe peppers",
+      "category": "peppers",
+      "unit": "500 g pouch",
+      "weightKg": 0.55,
+      "price": 7.5,
+      "blurb": "Deep-red sweet peppers, sun-dried whole. The colour base for stew.",
+      "description": "Whole tatashe peppers dried in the sun until leathery and deep red. Blend with scotch bonnet and onion for a stew base with real colour, or grind for a smoky dry rub. Sealed in a resealable pouch.",
+      "tags": ["Sun-dried", "Stew base"],
+      "badge": "New harvest",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "cameroon-pepper",
+      "name": "Cameroon pepper, ground",
+      "category": "peppers",
+      "unit": "250 g pouch",
+      "weightKg": 0.28,
+      "price": 6.0,
+      "blurb": "Small, fierce and aromatic. A little goes a long way.",
+      "description": "Ground cameroon pepper with a sharp, clean heat and a fruity finish. Use sparingly in stews, suya and pepper soup. Packed in a resealable pouch that keeps the aroma in.",
+      "tags": ["Hot", "Ground fresh"],
+      "available": true
+    },
+    {
+      "id": "sun-dried-crayfish",
+      "name": "Sun-dried crayfish",
+      "category": "peppers",
+      "unit": "500 g pouch",
+      "weightKg": 0.55,
+      "price": 9.5,
+      "blurb": "Clean, dry and deeply savoury. The backbone of good soup.",
+      "description": "Whole crayfish dried until brittle and clean, with no filler or grit. Grind into egusi, ogbono or pepper soup for the savoury depth that is hard to fake. Stored cool and sealed.",
+      "tags": ["Umami", "Soup essential"],
+      "available": true
+    },
+    {
+      "id": "suya-spice",
+      "name": "House suya spice",
+      "category": "peppers",
+      "unit": "200 g tin",
+      "weightKg": 0.24,
+      "price": 6.5,
+      "blurb": "Groundnut, ginger, garlic and chilli. Yaji, balanced for the grill.",
+      "description": "A balanced yaji blend: roasted groundnut, ginger, garlic, onion powder and chilli. Dust over grilled beef, chicken or tofu, or stir into yoghurt for a quick marinade. Tinned to travel.",
+      "tags": ["Yaji", "Blend"],
+      "badge": "Blend of the month",
+      "available": true
+    },
+    {
+      "id": "cold-pressed-palm-oil",
+      "name": "Cold-pressed palm oil",
+      "category": "oils",
+      "unit": "1 L bottle",
+      "weightKg": 1.1,
+      "price": 8.0,
+      "blurb": "Thick, red and unfiltered. Real palm oil, not the pale stuff.",
+      "description": "Unrefined red palm oil pressed from ripe fruit, with the deep colour and body that stews need. Bottled in food-grade PET with a tamper seal, padded for the journey. Solidifies in the cold — that is normal.",
+      "tags": ["Unrefined", "Stew essential"],
+      "badge": "Cold-pressed",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "ground-egusi",
+      "name": "Ground egusi",
+      "category": "oils",
+      "unit": "1 kg pouch",
+      "weightKg": 1.05,
+      "price": 9.5,
+      "blurb": "Melon seeds, milled coarse. Thick, nutty soup in one pot.",
+      "description": "Egusi melon seeds, cleaned and milled coarse so the soup keeps texture. Blend with pepper and onion, fry down, then simmer with stock and leafy greens. Sealed in a food-grade pouch.",
+      "tags": ["Milled", "Soup base"],
+      "available": true
+    },
+    {
+      "id": "ground-ogbono",
+      "name": "Ground ogbono",
+      "category": "oils",
+      "unit": "500 g pouch",
+      "weightKg": 0.55,
+      "price": 7.0,
+      "blurb": "Draw soup, sorted and milled. Smooth, not gluey.",
+      "description": "Ogbono seeds sorted for quality and milled fresh. Gives a proper draw to soup without turning sticky. Keep sealed and dry; a little goes a long way.",
+      "tags": ["Draw soup", "Fresh-milled"],
+      "available": true
+    },
+    {
+      "id": "smoked-mackerel",
+      "name": "Smoked mackerel",
+      "category": "frozen",
+      "unit": "1 kg pack",
+      "weightKg": 1.05,
+      "price": 13.0,
+      "blurb": "Golden, firm and smoky. Ready for beans, rice or pepper soup.",
+      "description": "Mackerel smoked over hardwood until the skin is golden and the flesh firm. Vacuum-sealed and frozen for the journey. Rehydrate in warm water, then flake into beans, rice or pepper soup.",
+      "tags": ["Vacuum-sealed", "Frozen"],
+      "badge": "Air-freighted",
+      "featured": true,
+      "available": true
+    },
+    {
+      "id": "stockfish-panla",
+      "name": "Stockfish (panla)",
+      "category": "frozen",
+      "unit": "1 kg pack",
+      "weightKg": 1.05,
+      "price": 16.0,
+      "blurb": "Dry, pale and pungent in the right way. Soup depth.",
+      "description": "Cured stockfish with a clean, pale flesh and the deep savoury aroma that defines egusi and pepper soup. Cut, vacuum-sealed and frozen. Soak and rinse before cooking.",
+      "tags": ["Cured", "Chef favourite"],
+      "available": true
+    },
+    {
+      "id": "plantain-chips",
+      "name": "Plantain chips",
+      "category": "snacks",
+      "unit": "300 g pouch",
+      "weightKg": 0.32,
+      "price": 5.5,
+      "blurb": "Thin, crisp and lightly salted. Gone in one sitting.",
+      "description": "Green plantain sliced thin, fried crisp and salted lightly. Packed in a foil-lined pouch so they arrive crunchy. The snack that disappears before the parcel is unpacked.",
+      "tags": ["Crisps", "Salted"],
+      "available": true
+    },
+    {
+      "id": "chin-chin",
+      "name": "Chin chin",
+      "category": "snacks",
+      "unit": "500 g tin",
+      "weightKg": 0.55,
+      "price": 6.5,
+      "blurb": "Crunchy, sweet and nutmeg-scented. Properly addictive.",
+      "description": "Bite-size fried dough with nutmeg and a clean crunch, packed in a keepsake tin. Made in small batches so they stay fresh through transit. Share them — or do not.",
+      "tags": ["Baked small-batch", "Sweet"],
+      "available": true
+    }
+  ],
+  "coldRoom": {
+    "eyebrow": "The Cold Room · Lagos",
+    "title": "Ice, made on schedule.",
+    "body": "Our Lekki cold room runs around the clock on filtered water and a calibrated freeze cycle. Clear cubes, block ice and crushed ice by the bag — plus commercial ice machines for rent when you would rather make your own.",
+    "image": "images/cold-ice.webp",
+    "machineImage": "images/cold-machine.webp",
+    "products": [
+      {
+        "id": "cube-5",
+        "name": "Clear ice cubes",
+        "size": "5 kg bag",
+        "price": 4.5,
+        "blurb": "Slow-frozen, clear cubes that melt slowly in the glass.",
+        "badge": "Best seller",
+        "available": true
+      },
+      {
+        "id": "cube-10",
+        "name": "Clear ice cubes",
+        "size": "10 kg bag",
+        "price": 8.0,
+        "blurb": "The party and restaurant size. Packed in a food-grade liner.",
+        "available": true
+      },
+      {
+        "id": "block-25",
+        "name": "Ice block",
+        "size": "25 kg block",
+        "price": 12.0,
+        "blurb": "Dense block ice for coolers, fish displays and events.",
+        "available": true
+      },
+      {
+        "id": "crushed-10",
+        "name": "Crushed ice",
+        "size": "10 kg bag",
+        "price": 9.0,
+        "blurb": "Freshly crushed for displays, seafood counters and cocktails.",
+        "available": true
+      },
+      {
+        "id": "event-pack",
+        "name": "Event pack",
+        "size": "20 × 5 kg bags",
+        "price": 80.0,
+        "blurb": "A full event's ice in one drop, with staggered delivery on request.",
+        "badge": "Events",
+        "available": true
+      }
+    ],
+    "zones": [
+      { "name": "Lekki Phase 1, Ikoyi & Victoria Island", "eta": "Same day", "note": "Order before 12:00" },
+      { "name": "Ajah, Sangotedo & Chevron", "eta": "Same day", "note": "Order before 11:00" },
+      { "name": "Ikeja & Lagos mainland", "eta": "Next day", "note": "Morning or evening window" },
+      { "name": "Epe & Ibeju-Lekki", "eta": "Scheduled", "note": "Two drops daily" }
+    ],
+    "notes": [
+      "Same-day delivery on orders confirmed before the zone cut-off.",
+      "Every bag is weighed before dispatch and packed in a food-grade liner.",
+      "Machine rental includes delivery, installation, sanitisation and a swap unit while yours is serviced."
+    ]
+  },
+  "rentals": [
+    {
+      "id": "countertop-40",
+      "name": "Countertop cube machine",
+      "output": "40 kg / 24h",
+      "power": "220–240 V",
+      "storage": "15 kg bin",
+      "daily": 35,
+      "weekly": 180,
+      "monthly": 520,
+      "deposit": 250,
+      "includes": ["Delivery & installation", "Deep-clean before handover", "First service included", "WhatsApp support line"],
+      "available": true
+    },
+    {
+      "id": "midcapacity-80",
+      "name": "Mid-capacity cube machine",
+      "output": "80 kg / 24h",
+      "power": "220–240 V",
+      "storage": "25 kg bin",
+      "daily": 55,
+      "weekly": 290,
+      "monthly": 850,
+      "deposit": 400,
+      "includes": ["Delivery & installation", "Deep-clean before handover", "First service included", "WhatsApp support line", "Filter set"],
+      "available": true
+    },
+    {
+      "id": "commercial-150",
+      "name": "Commercial cube machine",
+      "output": "150 kg / 24h",
+      "power": "220–240 V",
+      "storage": "50 kg bin",
+      "daily": 85,
+      "weekly": 450,
+      "monthly": 1300,
+      "deposit": 700,
+      "includes": ["Delivery & installation", "Deep-clean before handover", "Two services included", "Priority WhatsApp line", "Filter sets", "Site check before delivery"],
+      "available": true
+    }
+  ],
+  "markets": [
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "eta": "4–6 days",
+      "hubs": "London · Manchester · Birmingham",
+      "note": "Door-to-door with customs paperwork prepared by us."
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "eta": "5–8 days",
+      "hubs": "New York · Houston · Atlanta",
+      "note": "FDA-aware labelling and declaration support."
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "eta": "5–8 days",
+      "hubs": "Toronto · Calgary",
+      "note": "Food labelling guidance for CBSA clearance."
+    }
+  ],
+  "logistics": {
+    "steps": [
+      {
+        "title": "Tell us what is needed",
+        "body": "Build your list, then send it for a quote. We confirm grade, weight, packing and the delivery window before anything is bought."
+      },
+      {
+        "title": "We source and cure",
+        "body": "Buyers select your lines in Lagos markets. Peppers are sun-dried, fish smoked, oils sealed — then everything is weighed and photographed."
+      },
+      {
+        "title": "Cold-chain packing",
+        "body": "Frozen lines are vacuum-sealed and packed in insulated liners with temperature loggers where the route allows. Everything else travels sealed and padded."
+      },
+      {
+        "title": "Door to door",
+        "body": "Air freight, customs documents and last-mile delivery are handled as one job. You get a tracking reference and a delivery window."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are these genuine local products?",
+        "a": "Yes. We buy directly from established Lagos markets and known producers, and we grade by hand. If a line is not good enough on the day, we tell you before shipping rather than substituting quietly."
+      },
+      {
+        "q": "How are frozen and smoked goods shipped?",
+        "a": "Vacuum-sealed, frozen hard, then packed in insulated liners. Depending on the destination and carrier, we add dry ice or gel packs where permitted. Transit is planned to keep the frozen leg under 72 hours."
+      },
+      {
+        "q": "Who pays customs duties and taxes?",
+        "a": "Import duties and local taxes are the recipient's responsibility. We prepare accurate commercial invoices and packing lists so clearance is straightforward, and we flag anything that needs your attention before dispatch."
+      },
+      {
+        "q": "What can't you ship?",
+        "a": "Fresh produce, raw meat and some dairy are restricted or banned in several destinations, and liquids are capped by air-freight rules. We check your list against the destination before quoting and propose compliant alternatives."
+      },
+      {
+        "q": "Is there a minimum order?",
+        "a": "We quote from 5 kg combined weight. Smaller parcels are possible but the per-kilo freight makes them poor value, so we will tell you honestly if waiting and combining is the better move."
+      },
+      {
+        "q": "How do payments work?",
+        "a": "You approve the quote, then pay by secure transfer before dispatch. Bulk and wholesale orders can be split with a deposit. You receive a receipt and a weight record with every shipment."
+      },
+      {
+        "q": "Where does the ice business deliver?",
+        "a": "Same-day across Lekki, Ikoyi, Victoria Island, Ajah and Sangotedo, next-day to Ikeja and the mainland, and scheduled drops to Epe and Ibeju-Lekki. Cut-off times are shown on the Cold Room page."
+      },
+      {
+        "q": "What are the ice-machine rental terms?",
+        "a": "Rentals run from three days. Rates include delivery, installation and sanitisation, and the deposit is refundable on return in good condition. Long-term and event contracts are quoted individually."
+      }
+    ],
+    "packaging": [
+      "Stitched jute and food-grade liners for grains and flours",
+      "Vacuum sealing for fish, meat alternatives and smoked lines",
+      "Resealable pouches for peppers, spices and ground seeds",
+      "Padded, sealed cartons with a weight and contents label on every box"
+    ],
+    "restrictions": [
+      "Fresh produce and raw meat are destination-dependent and often prohibited",
+      "Liquids travel within air-freight volume limits and are double-sealed",
+      "Powders are declared accurately to avoid customs delays",
+      "We will decline a line outright rather than risk a seizure or a spoiled delivery"
+    ]
+  },
+  "about": {
+    "title": "Do the needful. We will handle the rest.",
+    "body": "The Needful exists for the families who want the real thing — not a pale imitation from a supermarket shelf. One team sources your list in Lagos, packs it properly, clears it through customs and gets it to your door. The same cold room that keeps your fish frozen also supplies clear ice across Lagos and rents machines to kitchens, bars and event teams.",
+    "points": [
+      "One team from market stall to front door — no lost handoffs",
+      "Honest grading: if it is not good, we say so before you pay",
+      "Cold chain, paperwork and last-mile handled as one job",
+      "Built for the diaspora: UK, US and Canada delivery windows"
+    ]
+  }
+}

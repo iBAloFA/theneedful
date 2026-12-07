@@ -7,7 +7,11 @@ import { asset, formatWeight, waHref } from '../lib/format'
 import { useSite } from '../lib/store'
 
 export default function ProductPage() {
-  const { id } = useParams()
+  const { id = '' } = useParams()
+  return <ProductDetail key={id} id={id} />
+}
+
+function ProductDetail({ id }: { id: string }) {
   const { content, price, addToCart } = useSite()
   const [qty, setQty] = useState(1)
   const product = content.products.find((item) => item.id === id)
@@ -15,7 +19,6 @@ export default function ProductPage() {
   useEffect(() => {
     if (product) document.title = `${product.name} — ${content.brand.name}`
     window.scrollTo({ top: 0 })
-    setQty(1)
   }, [product, content.brand.name])
 
   if (!product) {

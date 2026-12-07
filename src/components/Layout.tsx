@@ -29,6 +29,8 @@ const NAV = [
 
 const CURRENCIES: CurrencyCode[] = ['GBP', 'USD', 'CAD']
 
+const CURRENT_YEAR = new Date().getFullYear()
+
 const TITLES: Record<string, string> = {
   '/': 'The Needful — Classic pantry, cold chain, delivered.',
   '/pantry': 'Pantry — The Needful',
@@ -241,7 +243,7 @@ export default function Layout() {
         </div>
         <div className="container footer__bar">
           <span>
-            © {new Date().getFullYear()} {content.brand.legalName}. All rights reserved.
+            © {CURRENT_YEAR} {content.brand.legalName}. All rights reserved.
           </span>
           <span>
             Prices in {currency} · Shipping quoted by weight &amp; destination ·{' '}

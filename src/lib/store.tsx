@@ -59,7 +59,7 @@ export function SiteProvider({ children }: { children: ReactNode }) {
   const [source, setSource] = useState<'seed' | 'live'>('seed')
   const [currency, setCurrencyState] = useState<CurrencyCode>(() => {
     const stored = localStorage.getItem(CURRENCY_KEY)
-    return stored === 'USD' || stored === 'CAD' || stored === 'GBP' ? stored : 'GBP'
+    return stored === 'USD' || stored === 'CAD' || stored === 'NGN' || stored === 'GBP' ? stored : 'GBP'
   })
   const [cart, setCart] = useState<CartLine[]>(readStoredCart)
   const [cartOpen, setCartOpen] = useState(false)
@@ -117,7 +117,7 @@ export function SiteProvider({ children }: { children: ReactNode }) {
     [cartDetailed],
   )
 
-  const rate = content.currencies.rates[currency] ?? 1
+  const rate = content.currencies.rates[currency] ?? seed.currencies.rates[currency] ?? 1
   const convert = useCallback((gbp: number) => Math.round(gbp * rate * 100) / 100, [rate])
   const price = useCallback((gbp: number) => formatMoney(convert(gbp), currency), [convert, currency])
 

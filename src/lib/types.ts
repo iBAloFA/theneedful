@@ -1,4 +1,4 @@
-export type CurrencyCode = 'GBP' | 'USD' | 'CAD'
+export type CurrencyCode = 'GBP' | 'USD' | 'CAD' | 'NGN'
 
 export interface Product {
   id: string

@@ -91,9 +91,9 @@ export default function SiteAdmin() {
 
       <Panel
         title="Currency display"
-        description="Catalogue prices are stored in GBP. These rates convert them for display only — the invoice stays in GBP."
+        description="Catalogue prices are stored in GBP. These rates convert them for display in GBP, USD, CAD and NGN — the invoice stays in GBP."
       >
-        <div className="grid-3">
+        <div className="grid-4">
           <TextField label="Base currency" value="GBP" onChange={() => undefined} />
           <NumberField
             label="USD per £1"
@@ -116,6 +116,18 @@ export default function SiteAdmin() {
               setDraft((current) => ({
                 ...current,
                 currencies: { ...current.currencies, rates: { ...current.currencies.rates, CAD: rate } },
+              }))
+            }
+          />
+          <NumberField
+            label="NGN per £1"
+            value={currencies.rates.NGN}
+            step={0.01}
+            min={0.1}
+            onChange={(rate) =>
+              setDraft((current) => ({
+                ...current,
+                currencies: { ...current.currencies, rates: { ...current.currencies.rates, NGN: rate } },
               }))
             }
           />

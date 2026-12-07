@@ -4,6 +4,7 @@ export const CURRENCY_META: Record<CurrencyCode, { label: string; locale: string
   GBP: { label: 'GBP £', locale: 'en-GB' },
   USD: { label: 'USD $', locale: 'en-US' },
   CAD: { label: 'CAD C$', locale: 'en-CA' },
+  NGN: { label: 'NGN ₦', locale: 'en-NG' },
 }
 
 export function formatMoney(value: number, code: CurrencyCode): string {

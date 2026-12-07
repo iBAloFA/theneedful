@@ -28,7 +28,7 @@ npm run preview  # serve the production build
 - `coldRoom` (copy, ice lines, delivery zones), `rentals[]`
 - `markets[]`, `logistics` (steps, FAQs, packaging, restrictions), `about`
 
-Currency display is converted from GBP using the admin-editable `currencies.rates`. Invoices and quotes remain GBP-based.
+Currency display is converted from GBP using the admin-editable `currencies.rates` (GBP, USD, CAD and NGN). Invoices and quotes remain GBP-based.
 
 ## Admin panel
 

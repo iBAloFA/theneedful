@@ -27,7 +27,7 @@ const NAV = [
   { to: '/contact', label: 'Contact' },
 ]
 
-const CURRENCIES: CurrencyCode[] = ['GBP', 'USD', 'CAD']
+const CURRENCIES: CurrencyCode[] = ['GBP', 'USD', 'CAD', 'NGN']
 
 const CURRENT_YEAR = new Date().getFullYear()
 

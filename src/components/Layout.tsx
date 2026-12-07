@@ -56,7 +56,9 @@ export default function Layout() {
     setMenuOpen(false)
     closeCart()
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
-    document.title = TITLES[pathname] || `${content.brand.name} — ${content.brand.tagline}`
+    const pageTitle = TITLES[pathname]
+    if (pageTitle) document.title = pageTitle
+    else if (!pathname.startsWith('/pantry/')) document.title = `${content.brand.name} — ${content.brand.tagline}`
   }, [pathname, closeCart, content.brand.name, content.brand.tagline])
 
   useEffect(() => {

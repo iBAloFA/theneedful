@@ -52,9 +52,9 @@ export default function SiteAdmin() {
           <TextField
             label="WhatsApp number"
             value={contact.whatsapp}
-            onChange={(whatsapp) => patchContact({ whatsapp })}
+            onChange={(whatsapp) => patchContact({ whatsapp: whatsapp.replace(/\D/g, '') })}
             placeholder="2348012345678"
-            hint="Example: 234 801 234 5678 becomes 2348012345678. Until set, buttons open the WhatsApp share picker."
+            hint="Example: 234 801 234 5678 becomes 2348012345678. Spaces are stripped for you. Until set, buttons open the WhatsApp share picker."
             mono
           />
           <TextField

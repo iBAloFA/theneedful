@@ -1,4 +1,4 @@
-import { Link, Route, Routes } from 'react-router-dom'
+import { Link, Navigate, Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import Admin from './pages/Admin'
 import ColdRoom from './pages/ColdRoom'
@@ -40,6 +40,10 @@ export default function App() {
         <Route path="/cold-room" element={<ColdRoom />} />
         <Route path="/shipping" element={<Shipping />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/rentals" element={<Navigate to="/cold-room#rentals" replace />} />
+        <Route path="/ice" element={<Navigate to="/cold-room" replace />} />
+        <Route path="/faq" element={<Navigate to="/shipping#faq" replace />} />
+        <Route path="/about" element={<Navigate to="/contact#about" replace />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

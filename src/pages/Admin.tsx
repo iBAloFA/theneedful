@@ -379,9 +379,20 @@ export default function Admin() {
             <div className="admin-banner admin-banner--error">
               <AlertTriangle size={16} />
               <span>{publishError}</span>
-              <button type="button" onClick={reloadPublished} disabled={publishing}>
-                Reload published
-              </button>
+              {/contents/i.test(publishError) ? (
+                <a
+                  className="admin-banner__link"
+                  href="https://github.com/settings/tokens?type=beta"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Fix token permissions
+                </a>
+              ) : (
+                <button type="button" onClick={reloadPublished} disabled={publishing}>
+                  Reload published
+                </button>
+              )}
             </div>
           )}
 

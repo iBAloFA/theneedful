@@ -24,6 +24,11 @@ export interface CommitResult {
 
 const API = 'https://api.github.com'
 
+function tokenFix(repo: RepoConfig, detail?: string): string {
+  const lead = detail ? `${detail.replace(/\.$/, '')}. ` : ''
+  return `${lead}The token needs Contents: Read and write for ${repo.owner}/${repo.repo}. Edit the token on GitHub, then try again.`
+}
+
 export function defaultRepoConfig(): RepoConfig {
   return {
     owner: (import.meta.env.VITE_GITHUB_OWNER as string) || 'iBAloFA',
@@ -77,7 +82,13 @@ export async function getFile(token: string, repo: RepoConfig, path: string): Pr
     `/repos/${repo.owner}/${repo.repo}/contents/${path}?ref=${encodeURIComponent(repo.branch)}`,
   )
   if (response.status === 404) return null
-  if (!response.ok) throw new Error(`Could not load ${path} from GitHub.`)
+  if (!response.ok) {
+    if (response.status === 401 || response.status === 403) {
+      const body = (await response.json().catch(() => ({}))) as { message?: string }
+      throw new Error(tokenFix(repo, body.message))
+    }
+    throw new Error(`Could not load ${path} from GitHub.`)
+  }
   const data = (await response.json()) as { content?: string; sha: string }
   return { content: decodeBase64(data.content || ''), sha: data.sha }
 }
@@ -104,6 +115,7 @@ export async function putFile(
   }
   if (!response.ok) {
     const body = (await response.json().catch(() => ({}))) as { message?: string }
+    if (response.status === 401 || response.status === 403) throw new Error(tokenFix(repo, body.message))
     throw new Error(body.message || 'GitHub rejected the commit.')
   }
   const data = (await response.json()) as { commit: { sha: string; html_url: string } }
@@ -179,6 +191,7 @@ export async function uploadImage(
   })
   if (!response.ok) {
     const body = (await response.json().catch(() => ({}))) as { message?: string }
+    if (response.status === 401 || response.status === 403) throw new Error(tokenFix(repo, body.message))
     throw new Error(body.message || 'Image upload failed.')
   }
   const data = (await response.json()) as { commit: { html_url: string } }

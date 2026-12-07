@@ -3633,6 +3633,15 @@ h3 em {
   color: inherit;
 }
 
+.admin-banner__link {
+  margin-left: auto;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: inherit;
+}
+
 .admin-content {
   max-width: 1180px;
 }

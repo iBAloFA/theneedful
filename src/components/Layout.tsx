@@ -206,7 +206,6 @@ export default function Layout() {
             <Link to="/contact">Contact</Link>
             <Link to="/contact#about">About us</Link>
             <Link to="/shipping#faq">FAQs</Link>
-            <Link to="/admin">Admin panel</Link>
           </div>
 
           <div className="footer__col footer__contact">

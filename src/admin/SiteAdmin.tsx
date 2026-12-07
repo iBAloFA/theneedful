@@ -103,7 +103,7 @@ export default function SiteAdmin() {
             onChange={(rate) =>
               setDraft((current) => ({
                 ...current,
-                currencies: { ...current.currencies, rates: { ...current.currencies.rates, GBP: rate } },
+                currencies: { ...current.currencies, rates: { ...current.currencies.rates, GBP: Math.max(1, rate) } },
               }))
             }
           />
@@ -115,7 +115,7 @@ export default function SiteAdmin() {
             onChange={(rate) =>
               setDraft((current) => ({
                 ...current,
-                currencies: { ...current.currencies, rates: { ...current.currencies.rates, USD: rate } },
+                currencies: { ...current.currencies, rates: { ...current.currencies.rates, USD: Math.max(1, rate) } },
               }))
             }
           />
@@ -127,7 +127,7 @@ export default function SiteAdmin() {
             onChange={(rate) =>
               setDraft((current) => ({
                 ...current,
-                currencies: { ...current.currencies, rates: { ...current.currencies.rates, CAD: rate } },
+                currencies: { ...current.currencies, rates: { ...current.currencies.rates, CAD: Math.max(1, rate) } },
               }))
             }
           />

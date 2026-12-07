@@ -119,7 +119,8 @@ export function SiteProvider({ children }: { children: ReactNode }) {
     [cartDetailed],
   )
 
-  const rate = content.currencies.rates[currency] ?? seed.currencies.rates[currency] ?? 1
+  const rawRate = content.currencies.rates[currency] ?? seed.currencies.rates[currency] ?? 1
+  const rate = rawRate > 0 ? rawRate : 1
   const convert = useCallback((amount: number) => Math.round((amount / rate) * 100) / 100, [rate])
   const price = useCallback((amount: number) => formatMoney(convert(amount), currency), [convert, currency])
 

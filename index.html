@@ -30,6 +30,29 @@
         "knowsAbout": ["food export", "cold chain logistics", "ice supply"]
       }
     </script>
+    <script>
+      // GitHub Pages caches index.html for up to 10 minutes; auto-reload tabs
+      // that are still running a bundle older than the deployed one.
+      (function () {
+        window.addEventListener('load', function () {
+          var script = document.querySelector('script[type="module"][src*="assets/index-"]');
+          if (!script) return;
+          var last = Number(sessionStorage.getItem('tn.buildcheck') || 0);
+          if (Date.now() - last < 60000) return;
+          fetch(location.pathname + '?fresh=' + Date.now(), { cache: 'no-store' })
+            .then(function (response) {
+              return response.ok ? response.text() : '';
+            })
+            .then(function (html) {
+              var match = html.match(/assets\/index-[A-Za-z0-9_-]+\.js/);
+              if (!match || script.getAttribute('src').indexOf(match[0]) !== -1) return;
+              sessionStorage.setItem('tn.buildcheck', String(Date.now()));
+              location.replace(location.pathname + '?v=' + Date.now() + location.hash);
+            })
+            .catch(function () {});
+        });
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
